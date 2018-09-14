@@ -1,6 +1,6 @@
 [Introdução](https://github.com/joabbueno/prototipo/wiki/Introdu%C3%A7%C3%A3o)
 [Documento de Requisitos](https://github.com/joabbueno/prototipo/wiki/Documento-de-Requisitos)
-[Documento de Funcionalidade]
-[Documento de Código]
-[Documento de Hardware]
-[Documento de Arquitetura]
+[Documento de Funcionalidade] (https://github.com/joabbueno/prototipo/wiki/Documenta%C3%A7%C3%A3o-de-Funcionalidade)
+[Documento de Código] (https://github.com/joabbueno/prototipo/wiki/Documento-de-C%C3%B3digo)
+[Documento de Hardware] (https://github.com/joabbueno/prototipo/wiki/Documento-de-Hardware)
+[Documento de Arquitetura] (https://github.com/joabbueno/prototipo/wiki/Documenta%C3%A7%C3%A3o-de-Arquitetura)
