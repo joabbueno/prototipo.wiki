@@ -132,24 +132,28 @@ O controle aplicado além de evitar desperdícios de produtos químicos diminuin
 **Dado que** a válvula se encontra aberta<br></br>
 **E** apresenta estado de fechada no sistema<br></br>
 **Quando** atuo abrindo a válvula<br></br>
-E a válvula não muda de estado
-E transmite um erro informando que não pode atuar pois a válvula já está ligado
-E o sistema atualiza o estado da válvula.
-Cenário 4 - Falha na comunicação
-Dado que a válvula está desconectado do sistema ou planta do projeto
-Quando o sistema solicita qualquer forma de atuação da válvula
-Então o sistema transmite o comando para a válvula
-E mostra mensagem de time out porque a válvula não respondeu ao comando
-OU imediatamente mostra erro porque não encontrou o equipamento na rede.
-Funcionalidade 1 - Requisito 5: Controle do projeto (sistema)
+**E** a válvula não muda de estado<br></br>
+**E** transmite um erro informando que não pode atuar pois a válvula já está ligado<br></br>
+**E** o sistema atualiza o estado da válvula.<br></br>
+
+**Cenário 4 - Falha na comunicação**
+
+**Dado que** a válvula está desconectado do sistema ou planta do projeto<br></br>
+**Quando** o sistema solicita qualquer forma de atuação da válvula<br></br>
+**Então** o sistema transmite o comando para a válvula<br></br>
+**E** mostra mensagem de time out porque a válvula não respondeu ao comando<br></br>
+**OU** imediatamente mostra erro porque não encontrou o equipamento na rede.<br></br>
+
+**Funcionalidade 1 - Requisito 5: Controle do projeto (sistema)**
  
-Sendo Um usuário logado no sistema
-Posso deixar o comando de todos equipamentos em manual ou automático
-Para realizar controle do processo de decantação de água
+**Sendo** Um usuário logado no sistema<br></br>
+**Posso** deixar o comando de todos equipamentos em manual ou automático<br></br>
+**Para** realizar controle do processo de decantação de água<br></br>
  
-Cenário 1- Falha na comunicação
-Dado que o sistema não consegue atuar sobre os equipamentos, ou não está disponível
-Quando o usuário solicitar quaisquer comandos dentro do mesmo
-Então o sistema transmite o comando para os equipamentos
-E mostra mensagem de erro porque não encontrou a rede de atuação
-E solicita o reiniciamento do sistema.
+**Cenário 1- Falha na comunicação**
+
+**Dado que** o sistema não consegue atuar sobre os equipamentos, ou não está disponível<br></br>
+**Quando** o usuário solicitar quaisquer comandos dentro do mesmo<br></br>
+**Então** o sistema transmite o comando para os equipamentos<br></br>
+**E** mostra mensagem de erro porque não encontrou a rede de atuação<br></br>
+**E** solicita o reiniciamento do sistema.<br></br>
