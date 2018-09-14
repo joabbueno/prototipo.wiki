@@ -1,3 +1,5 @@
+[Home](https://github.com/joabbueno/prototipo/wiki)
+
 **Documento de Funcionalidade**
  
 O sistema Android juntamente com o Arduino incluso busca realizar o controle dos componentes do sistema de decantação de água, onde o mesmo representa um setor industrial de tratamento de água que possui automação em seu sistema. Busca-se com esse protótipo demonstrar aos interessados pela área a funcionalidade do controle através de placas programáveis, como também servir como base de estudo para implantação futura nas instalações industriais supracitada.
